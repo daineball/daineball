@@ -12,7 +12,7 @@ def github_json(path):
     req=urllib.request.Request('https://api.github.com/'+path,headers={'Accept':'application/vnd.github+json','User-Agent':'GoFirestorm-Profile','Authorization':f'Bearer {TOKEN}'} if TOKEN else {'Accept':'application/vnd.github+json','User-Agent':'GoFirestorm-Profile'})
     with urllib.request.urlopen(req,timeout=15) as resp: return json.load(resp)
 
-stats={'repos':'—','followers':'—','public_gists':'—'}
+stats={'public_repos':'—','followers':'—','public_gists':'—'}
 try:
     data=github_json('users/'+USER)
     stats={k:str(data.get(k,'—')) for k in stats}
@@ -42,7 +42,7 @@ line(243,'Compute','ROCm / GPU kernels')
 line(279,'Orchestration','Kubernetes / PodBro')
 line(315,'Inference','GoInferno / llama.cpp')
 line(351,'Training','GoIgnite / GoSpark')
-line(387,'Public repos',stats['repos'],'#8ee1b1')
+line(387,'Public repos',stats['public_repos'],'#8ee1b1')
 line(415,'Followers',stats['followers'],'#8ee1b1')
 out += ['<line x1="510" y1="436" x2="1045" y2="436" stroke="#2a3a48"/>',
 '<text x="510" y="463" fill="#8ee1b1" font-family="monospace" font-size="13">$ building AI infrastructure from the kernels up_</text>',
