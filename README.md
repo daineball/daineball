@@ -1,8 +1,8 @@
 <div align="center">
 
-![GoFirestorm terminal dashboard](assets/gofirestorm-terminal.svg)
+![GoFireStorm terminal dashboard](assets/gofirestorm-terminal.svg)
 
-# GoFirestorm · AI Infrastructure from the Kernels Up
+# GoFireStorm · AI Infrastructure from the Kernels Up
 
 **Go · Rust · C++ · GPU Compute · Inference · Training · Kubernetes**
 
@@ -15,12 +15,12 @@ Building practical AI systems from low-level kernels to managed model-serving in
 
 ## `$ whoami`
 
-I'm a systems-focused developer working on GPU acceleration, model inference, training pipelines, and orchestration. I like understanding the entire stack — from memory movement and kernels to model lifecycle and deployment.
+I'm **Daine W. Ball**, systems-focused developer and founder of [Saxonite Securities](https://github.com/Saxonite-Securities), working on GPU acceleration, model inference, training pipelines, and orchestration. I like understanding the entire stack — from memory movement and kernels to model lifecycle and deployment.
 
 ## `$ tree gofirestorm/`
 
 ```text
-GoFirestorm/
+GoFireStorm/
 ├── GoSpark      GPU kernels, tensor operations, execution
 ├── GoIgnite     Training and experiment pipelines
 ├── GoBlaze      Deployment, orchestration, runtime health
@@ -28,7 +28,6 @@ GoFirestorm/
 └── GoInferno    Model loading, inference, and serving
 
 Harold/         Personal AI research and integration
-Argus/          Observability and telemetry
 ```
 
 ## `$ cat engineering-focus.txt`
@@ -51,6 +50,6 @@ Argus/          Observability and telemetry
 
 <div align="center">
 
-*GoFirestorm // Keep the compute honest.* 🔥
+*GoFireStorm // Keep the compute honest.* 🔥
 
 </div>
