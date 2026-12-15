@@ -1,6 +1,6 @@
 <div align="center">
 
-![GoFireStorm terminal dashboard](assets/gofirestorm-terminal.svg)
+![GoFireStorm branding](assets/gofirestorm-branding.png)
 
 # GoFireStorm · AI Infrastructure from the Kernels Up
 
